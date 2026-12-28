@@ -7,6 +7,8 @@ but hasn't been invoiced.
 22 retained employees had not been invoiced, leaving $60,528 unclaimed
 (simulated data).
 
+![Dashboard](dashboard.png)
+
 ## Rules
 - All names and figures are fictional.
 - The grant maximum is $500,000.
@@ -21,4 +23,4 @@ but hasn't been invoiced.
 - `unbilled_employees.sql` finds eligible employees with no invoice.
 
 ## Tools
-MySQL
+MySQL, Power BI
