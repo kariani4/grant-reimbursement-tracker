@@ -1,13 +1,13 @@
 # Training Grant Reimbursement Tracker
 
-A SQL project that finds grant money that is eligible to be billed
-but hasn't been invoiced.
+A SQL and Power BI project that finds grant money that is eligible to be billed but hasn't been invoiced.
 
 ## Key finding
 22 retained employees had not been invoiced, leaving $60,528 unclaimed
 (simulated data).
 
 ![Dashboard](dashboard.png)
+RNs account for more than half of the unbilled amount.
 
 ## Rules
 - All names and figures are fictional.
