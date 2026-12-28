@@ -21,6 +21,7 @@ RNs account for more than half of the unbilled amount.
 ## Files
 - `setup.sql` creates the database and loads the data.
 - `unbilled_employees.sql` finds eligible employees with no invoice.
+- `grant_tracker.pbix` is the Power BI dashboard
 
 ## Tools
 MySQL, Power BI
